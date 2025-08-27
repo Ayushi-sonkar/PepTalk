@@ -9,7 +9,7 @@ export default function ChatInterface() {
   const [messages, setMessages] = useState([
     {
       role: 'assistant',
-      content: 'Hi there! I\'m PepTalk, and I\'m really glad you\'re here. 💙\n\nI\'m here to listen without judgment and support you through whatever you\'re experiencing. Whether you\'re having a tough day, feeling overwhelmed, or just need someone to talk to - I\'m here for you.\n\nHow are you feeling today? What\'s on your mind?',
+      content: 'Hi there! I&apos;m PepTalk, and I&apos;m really glad you&apos;re here. 💙\n\nI&apos;m here to listen without judgment and support you through whatever you&apos;re experiencing. Whether you&apos;re having a tough day, feeling overwhelmed, or just need someone to talk to - I&apos;m here for you.\n\nHow are you feeling today? What&apos;s on your mind?',
       timestamp: new Date(),
       emotionalState: 'welcoming'
     }
@@ -123,7 +123,7 @@ export default function ChatInterface() {
       console.error('Error sending message:', error);
       const errorMessage = {
         role: 'assistant',
-        content: 'I\'m having trouble connecting right now, but I want you to know that I\'m here for you. If you\'re in crisis, please reach out to a mental health professional. You matter. 💙',
+        content: 'I&apos;m having trouble connecting right now, but I want you to know that I&apos;m here for you. If you&apos;re in crisis, please reach out to a mental health professional. You matter. 💙',
         timestamp: new Date(),
         isError: true
       };
@@ -142,7 +142,7 @@ export default function ChatInterface() {
 
   const handleEmotionSelect = (emotion) => {
     setCurrentEmotion(emotion);
-    const emotionMessage = `I'm feeling ${emotion} right now.`;
+    const emotionMessage = `I&apos;m feeling ${emotion} right now.`;
     setInputMessage(prev => prev ? `${prev} ${emotionMessage}` : emotionMessage);
     inputRef.current?.focus();
   };
@@ -151,7 +151,7 @@ export default function ChatInterface() {
     setMessages([
       {
         role: 'assistant',
-        content: 'Hi there! I\'m PepTalk, and I\'m really glad you\'re here. 💙\n\nI\'m here to listen without judgment and support you through whatever you\'re experiencing. Whether you\'re having a tough day, feeling overwhelmed, or just need someone to talk to - I\'m here for you.\n\nHow are you feeling today? What\'s on your mind?',
+        content: 'Hi there! I&apos;m PepTalk, and I&apos;m really glad you&apos;re here. 💙\n\nI&apos;m here to listen without judgment and support you through whatever you&apos;re experiencing. Whether you&apos;re having a tough day, feeling overwhelmed, or just need someone to talk to - I&apos;m here for you.\n\nHow are you feeling today? What&apos;s on your mind?',
         timestamp: new Date(),
         emotionalState: 'welcoming'
       }
@@ -166,12 +166,12 @@ export default function ChatInterface() {
   };
 
   const quickResponses = [
-    "I'm feeling overwhelmed",
+    "I&apos;m feeling overwhelmed",
     "I need someone to talk to",
-    "I'm having a bad day",
-    "I'm anxious about something",
+    "I&apos;m having a bad day",
+    "I&apos;m anxious about something",
     "I feel lonely",
-    "I'm stressed about work/school"
+    "I&apos;m stressed about work/school"
   ];
 
   const handleQuickResponse = (response) => {
@@ -346,8 +346,8 @@ export default function ChatInterface() {
                   onKeyPress={handleKeyPress}
                   placeholder={
                     userPreferences.name 
-                      ? `Hi ${userPreferences.name}, what's on your mind?`
-                      : "Share what's on your mind... I'm here to listen 💙"
+                      ? `Hi ${userPreferences.name}, what&apos;s on your mind?`
+                      : "Share what&apos;s on your mind... I&apos;m here to listen 💙"
                   }
                   className="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent resize-none"
                   rows="3"
@@ -362,12 +362,12 @@ export default function ChatInterface() {
                 <button
                   onClick={sendMessage}
                   disabled={!inputMessage.trim() || isLoading}
-                  className="bg-gradient-to-r from-purple-500 to-blue-500 text-white px-6 py-3 rounded-lg hover:from-purple-600 hover:to-blue-600 disabled:opacity-50 disabled:cursor-not-allowed transition-all flex items-center space-x-2 font-medium"
+                                    className="bg-gradient-to-r from-purple-500 to-blue-500 text-white px-6 py-3 rounded-lg hover:from-purple-600 hover:to-blue-600 disabled:opacity-50 disabled:cursor-not-allowed transition-all flex items-center space-x-2 font-medium"
                 >
                   {isLoading ? (
                     <>
                       <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin"></div>
-                                      <span>Sending...</span>
+                      <span>Sending...</span>
                     </>
                   ) : (
                     <>
@@ -438,7 +438,7 @@ export default function ChatInterface() {
         <div className="mt-4 p-4 bg-blue-50 border border-blue-200 rounded-lg">
           <div className="flex items-center space-x-2 mb-2">
             <span className="text-blue-600 text-lg">📊</span>
-            <h3 className="font-semibold text-blue-800">Today's Emotional Journey</h3>
+            <h3 className="font-semibold text-blue-800">Today&apos;s Emotional Journey</h3>
           </div>
           <div className="flex flex-wrap gap-2">
             {sessionStats.emotionsShared.map((emotion, index) => (

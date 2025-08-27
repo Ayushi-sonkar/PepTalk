@@ -171,7 +171,7 @@ export default function CopingStrategies({ strategies, emotionalState, onStrateg
       {completedStrategies.length > 0 && (
         <div className="mt-4 p-3 bg-green-50 border border-green-200 rounded-lg">
           <p className="text-sm text-green-800">
-            🎉 Great job! You've tried {completedStrategies.length} coping strateg{completedStrategies.length === 1 ? 'y' : 'ies'}. 
+            🎉 Great job! You&apos;ve tried {completedStrategies.length} coping strateg{completedStrategies.length === 1 ? 'y' : 'ies'}. 
             How are you feeling now?
           </p>
         </div>

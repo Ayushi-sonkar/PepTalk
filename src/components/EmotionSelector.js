@@ -38,13 +38,13 @@ export default function EmotionSelector({ onEmotionSelect, currentEmotion }) {
       
       {isExpanded && (
         <div className="mt-3 p-4 bg-white rounded-lg border border-gray-200 shadow-sm animate-fadeIn">
-          <p className="text-sm text-gray-600 mb-3">Select how you're feeling right now:</p>
+          <p className="text-sm text-gray-600 mb-3">Select how you&apos;re feeling right now:</p>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2">
             {emotions.map((emotion) => (
               <button
                 key={emotion.name}
                 onClick={() => handleEmotionClick(emotion)}
-                className={`
+                                className={`
                   flex flex-col items-center p-3 rounded-lg border-2 transition-all hover:scale-105
                   ${currentEmotion === emotion.name 
                     ? emotion.color + ' ring-2 ring-purple-400' 
